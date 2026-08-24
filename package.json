@@ -1,0 +1,9 @@
+{
+  "name": "siteforge-ai",
+  "version": "4.1.0",
+  "private": true,
+  "description": "SiteForge AI — Lunar Electric Purple, Vercel-native AI website builder.",
+  "scripts": {"start":"node server.js"},
+  "engines": {"node": ">=18"},
+  "dependencies": {"express":"^5.1.0"}
+}
